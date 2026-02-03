@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">PccoeArtCircle</string>
+    <string name="app_logo_description">PCCOE Art Circle Logo</string>
+    <string name="title_art_circle_pccoe">Art Circle PCCOE</string>
+    <string name="login_label">Log In</string>
+    <string name="signup_label">Sign Up</string>
+    <string name="email_hint">Email id</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button_text">Log In</string>
+    <string name="guest_button_text">Continue as Guest</string>
+    <string name="username_hint">Username</string>
+    <string name="hello_guest_user">Hello, Guest User</string>
+    <string name="home_tab">Home</string>
+    <string name="activities_tab">Activities</string>
+    <string name="register_tab">Register</string>
+    <string name="events_tab">Events</string>
+    <string name="objective_title">Objective</string>
+    <string name="objective_text">To promote cultural activities among students and to provide platform to students to show case their various arts / skills / talents.</string>
+    <string name="functions_title">Functions</string>
+    <string name="functions_text">• To plan, coordinate and control cultural activities of the students.\n• To guide students to participate in various competitions.\n• To provide proper guidance to students through experts to enhance their skills/arts for overall development.\n• To arrange for providing essential facilities to the students for preparation and practice.\n• Monitor and maintain utmost discipline during practice, preparation and conduct of the events.</string>
+    <string name="in_charge_title">Meet Your Art Circle In-Charge</string>
+    <string name="in_charge_name">Dr. Masnaji R. Nukulwar</string>
+    <string name="in_charge_role">PCCOE Art Circle In-Charge</string>
+    <string name="in_charge_email">Email ID: masnaji.nukulwar@pccoepune.org</string>
+    <string name="in_charge_contact">Contact: 7263026572</string>
+
+    <string name="dept_coordinators_title">Art Circle Department Coordinators :-</string>
+    <string name="college_coordinators_title">College Level Students Coordinator A.Y. 2025-26</string>
+    <string name="clubs_title">Clubs Formed as Per Students\' Interest A.Y. 2025-26</string>
+
+    <!-- Table Headers -->
+    <string name="sr_no">Sr. No.</string>
+    <string name="name">Name</string>
+    <string name="department">Department</string>
+    <string name="mobile_no">Mobile No.</string>
+    <string name="email_id">Email ID</string>
+    <string name="designation">Designation</string>
+    <string name="clubs">Clubs</string>
+    <string name="heads">Heads</string>
+    <string name="co_head">Co-head</string>
+
+    <!-- Content Descriptions -->
+    <string name="logout_icon_desc">Logout Button</string>
+    <string name="toolbar_logo_desc">Toolbar App Logo</string>
+    <string name="in_charge_image_desc">Photo of Dr. Masnaji R. Nukulwar</string>
+
+    <!-- Department Coordinators Data -->
+    <string name="d1_name">Dr. M. R. Nukulwar (In-Charge)</string>
+    <string name="d1_dept">Mechanical</string>
+    <string name="d1_mob">7263026572</string>
+    <string name="d1_email">masnaji.nukulwar@pccoepune.org</string>
+    <string name="d2_name">Mrs. P. V. Kalokhe</string>
+    <string name="d2_dept">Civil</string>
+    <string name="d2_mob">7410031818</string>
+    <string name="d2_email">pratima.kalokhe@pccoepune.org</string>
+    <string name="d3_name">Mrs. M. A. Suryavanshi</string>
+    <string name="d3_dept">Computer</string>
+    <string name="d3_mob">8329336695</string>
+    <string name="d3_email">madhuri.suryavanshi@pccoepune.org</string>
+    <string name="d4_name">Mrs. Suvarna Bhatsangave</string>
+    <string name="d4_dept">CSE (AI ML)</string>
+    <string name="d4_mob">7039066266</string>
+    <string name="d4_email">suvarna.bhatsangave@pccoepune.org</string>
+    <string name="d5_name">Mrs. A. V. Khamare</string>
+    <string name="d5_dept">ENTC</string>
+    <string name="d5_mob">9527137558</string>
+    <string name="d5_email">archana.khamare@pccoepune.org</string>
+    <string name="d6_name">Mrs. Shweta Devdas</string>
+    <string name="d6_dept">IT</string>
+    <string name="d6_mob">8830905693</string>
+    <string name="d6_email">shweta.devdas@pccoepune.org</string>
+    <string name="d7_name">Mr. Anandkumar Birajdar</string>
+    <string name="d7_dept">Comp. (Regional)</string>
+    <string name="d7_mob">9960007589</string>
+    <string name="d7_email">anand.birajdar@pccoepune.org</string>
+    <string name="d8_name">Mr. Bali Khurana</string>
+    <string name="d8_dept">MCA</string>
+    <string name="d8_mob">9834877544</string>
+    <string name="d8_email">bali.khurana@pccoepune.org</string>
+    <string name="d9_name">Mrs. Falguni</string>
+    <string name="d9_dept">AS&amp;H</string>
+    <string name="d9_mob">8263852251</string>
+    <string name="d9_email">falguni.bhavsar@pccoepune.org</string>
+
+    <!-- College Level Students Data -->
+    <string name="s1_desig">Co-Ordinator</string>
+    <string name="s1_name">Anushka Bhoite</string>
+    <string name="s2_desig">Secretary</string>
+    <string name="s2_name">Ajinkya Chaudhari</string>
+    <string name="s3_desig">Vipra (Student Representative)</string>
+    <string name="s3_name">Aarya Deshpande</string>
+    <string name="s4_desig">Treasurer</string>
+    <string name="s4_name">Shivam Khetan</string>
+    <string name="s5_desig">Convener</string>
+    <string name="s5_name">Advait Nathe</string>
+
+    <!-- Clubs Data -->
+    <string name="c1_club">Theatre</string>
+    <string name="c1_head">Mansi Dixit</string>
+    <string name="c1_cohead">Aryan Talwe</string>
+    <string name="c2_club">Dance</string>
+    <string name="c2_head">Jai Yewale</string>
+    <string name="c2_cohead">Akanksha Kulkarni</string>
+    <string name="c3_club">Art and Painting</string>
+    <string name="c3_head">Shivam Khetan</string>
+    <string name="c3_cohead">Prerna Gaikwad</string>
+    <string name="c4_club">Music/Singing</string>
+    <string name="c4_head">Raghvendra Karande</string>
+    <string name="c4_cohead">Atharva Deshmukh</string>
+    <string name="c5_club">Writing/Poetry</string>
+    <string name="c5_head">Anushka Bhoite</string>
+    <string name="c5_cohead">Parth Deshmukh</string>
+    <string name="c6_club">Short Film</string>
+    <string name="c6_head">Vaibhav Dandge</string>
+    <string name="c6_cohead">Sakshi Jadhav, Rehan Hakim</string>
+    <string name="c7_club">Rangoli</string>
+    <string name="c7_head">Vibhuti Sahu</string>
+    <string name="c7_cohead">Rasika Arote</string>
+    <string name="c8_club">Anchoring</string>
+    <string name="c8_head">Samruddhi Nimbalkar</string>
+    <string name="c8_cohead">Rutuja Pawar</string>
+    <string name="c9_club">Photography</string>
+    <string name="c9_head">Swapnil Devkate</string>
+    <string name="c9_cohead">Atharva Thakur</string>
+    <string name="c10_club">Digital Marketing and Social media</string>
+    <string name="c10_head">Adinna Thawre</string>
+    <string name="c10_cohead">Shreya Dhakne, Riya Salgar</string>
+
+    <string name="event_pics_tab">Event Pics</string>
+    <string name="permissions_tab">Permissions</string>
+    <string name="account_management_tab">Accounts</string>
+
+</resources>

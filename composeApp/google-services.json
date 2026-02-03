@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "466433026744",
+    "project_id": "pccoeartcircle-de114",
+    "storage_bucket": "pccoeartcircle-de114.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466433026744:android:83806d37f6ad58aca6e24d",
+        "android_client_info": {
+          "package_name": "com.atharva.pccoeartcircle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABS0H-huqvfqyR189-XJajwtMvh4uoQc8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
